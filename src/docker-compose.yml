@@ -1,8 +1,6 @@
-version: '3.4'
-
 services:
   eshopdb:
-    image: postgres
+    image: postgres:17.7
 
   distributedcache:
     image: redis
